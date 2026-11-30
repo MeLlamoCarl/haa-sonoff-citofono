@@ -84,6 +84,10 @@ El botón de apertura normalmente une dos de los bornes donde llegan los cables 
    - **`1`** → abierto
 4. Los dos bornes que marcan ~000, uno por cada polo del botón, son los que buscas.
 
+En el Fermax 80447 fueron los bornes **1** y **3** de la bornera CN1, y el botón de apertura es la pestaña metálica de la derecha (P1):
+
+![Fermax 80447: bornera CN1 y botón de apertura P1](images/fermax-80447-open.jpg)
+
 > El modo diodo funciona bien aunque el citófono esté energizado, porque solo interesan las lecturas cobre contra cobre. En algunos multímetros baratos el rango Ω falla (por ejemplo, `-1` con las puntas juntas): usa el modo diodo.
 
 ## 3. Configuración HAA

@@ -84,6 +84,10 @@ The door button usually joins two of the terminals where the building's wires ar
    - **`1`** → open
 4. The two terminals that read ~000, one for each pole of the button, are the ones you want.
 
+In the Fermax 80447 they were terminals **1** and **3** of the CN1 block, and the door button is the metal tab on the right (P1):
+
+![Fermax 80447: terminal block CN1 and door button P1](images/fermax-80447-open.jpg)
+
 > Diode mode works well even with the intercom powered, because you only care about copper-to-copper readings. On some cheap meters the Ω range misbehaves (e.g. `-1` with probes touching) — use diode mode instead.
 
 ## 3. HAA configuration
