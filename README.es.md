@@ -22,6 +22,12 @@ Sirve para cualquier citófono cuya puerta se abra **cerrando un contacto** (un 
 
 ## Cómo funciona
 
+El portón está afuera, pero toda la instalación va **dentro de la casa**, junto al citófono. El Sonoff aprieta el botón de apertura por ti, así que puedes abrir desde cualquier lugar y sin llave.
+
+![Cómo funciona: portón, citófono y Sonoff](images/diagram-es.png)
+
+Detalle de la conexión:
+
 ```
 Borne A del citófono ──●──[ botón apertura ]──●── Borne B del citófono
                        │                      │

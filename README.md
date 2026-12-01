@@ -22,6 +22,12 @@ It works with any intercom whose door opens by **closing a contact** (a push but
 
 ## How it works
 
+The gate is outside, but everything is installed **inside your home**, next to the intercom handset. The Sonoff presses the door button for you, so you can open the gate from anywhere, without a key.
+
+![How it works: gate, intercom and Sonoff](images/diagram-en.png)
+
+Wiring detail:
+
 ```
 Intercom terminal A ──●──[ door button ]──●── Intercom terminal B
                       │                   │
