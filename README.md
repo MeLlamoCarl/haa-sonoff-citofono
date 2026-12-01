@@ -1,6 +1,6 @@
 # Sonoff + HAA: open your building's intercom door from Apple Home
 
-**English** · [Español](README.es.md)
+**English** · [Español](README.es.md) · [PDF guide (Spanish)](Citofono_con_Sonoff_BasicR4_HAA.pdf)
 
 Turn a **Sonoff Basic R4** running **[HAA](https://github.com/RavenSystem/esp-homekit-devices)** into a dry contact wired **in parallel with the door-release button** of an intercom handset. The door then shows up in Apple Home as a **lock**: unlock it from anywhere, it gives a 1-second pulse, and it locks itself again.
 

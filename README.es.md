@@ -1,6 +1,6 @@
 # Sonoff + HAA: abre la puerta del citófono desde Apple Home
 
-[English](README.md) · **Español**
+[English](README.md) · **Español** · [Guía en PDF](Citofono_con_Sonoff_BasicR4_HAA.pdf)
 
 Convierte un **Sonoff Basic R4** con **[HAA](https://github.com/RavenSystem/esp-homekit-devices)** en un contacto seco conectado **en paralelo al botón de apertura** del citófono. La puerta aparece en Apple Home como **cerradura**: la desbloqueas desde donde estés, da un pulso de 1 segundo y se vuelve a bloquear sola.
 
