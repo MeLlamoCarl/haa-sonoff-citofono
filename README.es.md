@@ -80,7 +80,13 @@ En el Basic R4 (`BASIC R4 V1.0 2023.07.03`) el contacto del relé está entre **
 
 ## 2. Encontrar los bornes del botón
 
-El botón de apertura normalmente une dos de los bornes donde llegan los cables del edificio. Para saber cuáles:
+Este es el botón que el Sonoff va a apretar por ti: el **botón de apertura** (el de la llave) del citófono.
+
+| | |
+|---|---|
+| ![Botón de apertura del Fermax 80447](images/fermax-80447-button.jpg) | ![Botón de apertura, con el auricular descolgado](images/fermax-80447-button-handset-off.jpg) |
+
+Por dentro, este botón une dos de los bornes donde llegan los cables del edificio. Para saber cuáles:
 
 1. Abre el citófono y ubica el **botón de apertura** (el de la llave). No lo confundas con el **interruptor de colgado** del auricular.
 2. Pon el multímetro en **modo diodo (▶|)**. Con las puntas juntas debe marcar ~000; separadas, `1`.

@@ -80,7 +80,13 @@ On the Basic R4 (`BASIC R4 V1.0 2023.07.03`) the relay contact sits between **In
 
 ## 2. Find the button terminals on your intercom
 
-The door button usually joins two of the terminals where the building's wires arrive. Find which two:
+This is the button the Sonoff will press for you: the **door button** (key icon) on the intercom handset.
+
+| | |
+|---|---|
+| ![Door button on the Fermax 80447](images/fermax-80447-button.jpg) | ![Door button, handset off the hook](images/fermax-80447-button-handset-off.jpg) |
+
+Inside, this button joins two of the terminals where the building's wires arrive. Find which two:
 
 1. Open the handset and find the **door-release button** (the key icon). Don't confuse it with the **hook switch** of the handset.
 2. Set the multimeter to **diode mode (▶|)**. Touch the probes together: it should read ~000. Apart: `1`.
